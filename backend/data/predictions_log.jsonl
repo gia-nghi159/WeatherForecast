@@ -1,10 +1,3 @@
-{"predicted_at": "2026-09-20", "target_date": "2026-09-21", "horizon_days": 1, "predicted_tmax_c": 35.34, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-22", "horizon_days": 2, "predicted_tmax_c": 35.12, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-23", "horizon_days": 3, "predicted_tmax_c": 34.74, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-24", "horizon_days": 4, "predicted_tmax_c": 34.14, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-25", "horizon_days": 5, "predicted_tmax_c": 33.62, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-26", "horizon_days": 6, "predicted_tmax_c": 33.52, "model_version": "lasso_v1.0"}
-{"predicted_at": "2026-09-20", "target_date": "2026-09-27", "horizon_days": 7, "predicted_tmax_c": 33.36, "model_version": "lasso_v1.0"}
 {"predicted_at": "2026-09-21", "target_date": "2026-09-22", "horizon_days": 1, "predicted_tmax_c": 34.62, "model_version": "lasso_v1.0"}
 {"predicted_at": "2026-09-21", "target_date": "2026-09-23", "horizon_days": 2, "predicted_tmax_c": 33.97, "model_version": "lasso_v1.0"}
 {"predicted_at": "2026-09-21", "target_date": "2026-09-24", "horizon_days": 3, "predicted_tmax_c": 33.91, "model_version": "lasso_v1.0"}
@@ -495,3 +488,10 @@
 {"predicted_at": "2026-12-19", "target_date": "2026-12-24", "horizon_days": 5, "predicted_tmax_c": 18.34, "model_version": "lasso_v1.0"}
 {"predicted_at": "2026-12-19", "target_date": "2026-12-25", "horizon_days": 6, "predicted_tmax_c": 18.68, "model_version": "lasso_v1.0"}
 {"predicted_at": "2026-12-19", "target_date": "2026-12-26", "horizon_days": 7, "predicted_tmax_c": 19.44, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-21", "horizon_days": 1, "predicted_tmax_c": 16.7, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-22", "horizon_days": 2, "predicted_tmax_c": 17.04, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-23", "horizon_days": 3, "predicted_tmax_c": 17.17, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-24", "horizon_days": 4, "predicted_tmax_c": 17.34, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-25", "horizon_days": 5, "predicted_tmax_c": 17.54, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-26", "horizon_days": 6, "predicted_tmax_c": 17.83, "model_version": "lasso_v1.0"}
+{"predicted_at": "2026-12-20", "target_date": "2026-12-27", "horizon_days": 7, "predicted_tmax_c": 18.19, "model_version": "lasso_v1.0"}
